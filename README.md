@@ -133,9 +133,9 @@
 - 第3回 (2026/10/20) [第3回授業板書](https://masataka123.github.io/2026_winter_Riemann_surface/material/3_授業板書.pdf)
 - 第4回 (2026/10/27) [第4回授業板書](https://masataka123.github.io/2026_winter_Riemann_surface/material/4_授業板書.pdf)
 - 第5回 (2026/11/10) [第5回授業板書](https://masataka123.github.io/2026_winter_Riemann_surface/material/5_授業板書.pdf)
-- 第6回 (2026/11/17) 
+- 第6回 (2026/11/17) [第6回授業板書](https://masataka123.github.io/2026_winter_Riemann_surface/material/6_授業板書.pdf)
 -  (2026/11/24) 休講 
-- 第7回 (2026/12/01)
+- 第7回 (2026/12/01) [第7回授業板書](https://masataka123.github.io/2026_winter_Riemann_surface/material/7_授業板書.pdf)
 - 第8回 (2026/12/08)
 - 第9回 (2026/12/15)
 - 第10回 (2026/12/22)
